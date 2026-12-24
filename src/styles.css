@@ -1,0 +1,57 @@
+
+:root{--red:#9b1028;--wine:#3d0713;--gold:#e7c98a;--ivory:#f8f0df}
+*{box-sizing:border-box;margin:0}
+body{min-height:100vh;overflow-x:hidden;background:radial-gradient(ellipse at 50% 75%,var(--wine),#050203 70%) fixed #050203;color:var(--ivory);font:500 1.2rem/1.6 'Cormorant Garamond',Georgia,serif;text-align:center}
+canvas{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+section{display:none;position:relative;min-height:100svh;padding:70px 18px 40px;flex-direction:column;align-items:center;justify-content:center;gap:18px}
+section.on{display:flex;animation:in 1.2s both}
+@keyframes in{from{opacity:0;transform:scale(.94)}}
+@keyframes rise{to{opacity:1}}
+.s{opacity:0;animation:rise 1s forwards;animation-delay:var(--d)}
+h1,h2{color:var(--gold);line-height:1.15;text-shadow:0 0 24px #e7c98a66}
+h1{font-size:clamp(2rem,9vw,4rem)}h2{font-size:clamp(1.5rem,6.5vw,2.8rem);max-width:700px}
+.big{font-size:clamp(8rem,42vw,15rem);line-height:1}
+button{font:700 1.05rem 'Cormorant Garamond',serif;letter-spacing:.06em;color:var(--ivory);background:linear-gradient(#b41834,#6d091c);border:1px solid var(--gold);border-radius:40px;padding:13px 28px;box-shadow:0 0 22px #e7c98a44;cursor:pointer;position:relative;z-index:2;transition:.2s}
+button:hover{box-shadow:0 0 34px #e7c98a99}button:active{transform:scale(.95)}
+nav{position:fixed;top:calc(8px + env(safe-area-inset-top));right:8px;z-index:9;display:flex;gap:6px}
+nav button{font-size:.85rem;padding:6px 12px;background:#0008}
+.cake{width:270px;position:relative;padding-top:70px;transform-style:preserve-3d;animation:sway 7s ease-in-out infinite alternate}
+@keyframes sway{from{transform:perspective(800px) rotateY(-9deg)}to{transform:perspective(800px) rotateY(9deg)}}
+.tier{margin:-12px auto 0;height:65px;position:relative;border-radius:50%/18px;background:linear-gradient(90deg,#4b0614,#b51d38 45%,#590817);border-bottom:7px solid var(--gold);box-shadow:0 14px 20px #0009}
+.tier:before{content:"";position:absolute;inset:-12px 0 auto;height:26px;border-radius:50%;background:var(--ivory);border:3px solid var(--gold)}
+.t1{width:180px;z-index:2}.t2{width:260px;z-index:1}
+.num{position:absolute;inset:14px 0 0;font-size:2.2rem;font-weight:700;color:var(--gold)}
+.c{position:absolute;width:4px;height:26px;background:repeating-linear-gradient(45deg,#fff 0 3px,var(--gold) 3px 6px);z-index:3}
+.c:after{content:"";position:absolute;left:-2px;top:-12px;width:8px;height:12px;border-radius:50% 50% 45% 45%;background:#ffd36b;box-shadow:0 0 10px 3px #ff9a2e;animation:fl .25s infinite alternate}
+@keyframes fl{to{transform:scale(.8,1.15) rotate(6deg)}}
+.glow .c:after{box-shadow:0 0 22px 9px #ffb347}
+.gift{position:relative;width:220px;height:250px;margin-top:90px;perspective:800px}
+.gift div{position:absolute}
+.box{inset:100px 10px 0;z-index:3;background:linear-gradient(90deg,transparent 43%,var(--gold) 44% 56%,transparent 57%),linear-gradient(135deg,#b3152f,#4d0512);box-shadow:0 30px 40px #000c,inset 0 0 30px #0008}
+.lid{left:0;right:0;top:72px;height:38px;z-index:4;background:linear-gradient(90deg,#8d0e25 43%,var(--gold) 44% 56%,#8d0e25 57%);transform-origin:left;box-shadow:0 6px 10px #0007}
+.bow{left:70px;top:38px;width:80px;height:36px;z-index:5}
+.bow:before,.bow:after{content:"";position:absolute;width:42px;height:28px;border:8px solid var(--gold);border-radius:50% 50% 10% 50%;transform:rotate(20deg)}
+.bow:after{right:0;transform:rotate(-20deg) scaleX(-1)}
+.env{width:170px;height:110px;left:25px;top:115px;z-index:2;background:linear-gradient(160deg,#c31d39,#76081d);border:1px solid var(--gold);box-shadow:0 0 30px #e7c98a77}
+.seal{position:absolute;left:50%;top:50%;width:42px;height:42px;margin:-21px;border-radius:50%;background:radial-gradient(#e7c98a,#8c6a2e);color:var(--wine);line-height:42px;font-weight:700}
+.flap{position:absolute;inset:0 0 40%;background:#a3112b;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:1s;z-index:1}
+.big-env{width:min(300px,85vw);height:190px;position:relative;margin-top:100px;background:#80091f;border:1px solid var(--gold);perspective:700px}
+.paper0{position:absolute;inset:14px 20px;background:var(--ivory);transition:1.3s .9s}
+.front{position:absolute;inset:0;background:linear-gradient(#b0142f,#6d081b);clip-path:polygon(0 0,50% 55%,100% 0,100% 100%,0 100%);z-index:2}
+.big-env .seal{z-index:4;transition:.5s}
+.opening .flap{transform:rotateX(180deg);z-index:0}.opening .paper0{transform:translateY(-110px)}.opening .seal{opacity:0}
+article{width:100%;max-width:620px;text-align:left;color:#32150f;background:repeating-linear-gradient(3deg,#0000 0 3px,#8a5a2008 3px 4px),var(--ivory);border:7px double var(--red);outline:2px solid var(--gold);outline-offset:-14px;padding:38px 24px;box-shadow:0 25px 60px #000b;animation:unfold 1.3s both;transform-origin:top}
+@keyframes unfold{from{opacity:0;transform:perspective(900px) rotateX(-70deg) scale(.9)}}
+article h2{color:var(--red);text-shadow:none;text-align:center}
+#text{white-space:pre-wrap;margin-top:20px}
+#text.typing:after{content:"|";animation:bl .8s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+#line{height:2px;width:0;background:#b08d45;margin:18px 0}
+#sig{font:2.6rem 'Great Vibes',cursive;color:var(--red);clip-path:inset(0 100% 0 0);transition:clip-path 2.2s}
+.done #line{width:100%}.done #sig{clip-path:inset(0)}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}}
+.rays{position:fixed;inset:-50%;pointer-events:none;background:repeating-conic-gradient(from 0deg at 50% 50%,#e7c98a0d 0 4deg,#0000 4deg 20deg);animation:spin 90s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.ribbon{left:97px;top:72px;width:26px;height:178px;background:linear-gradient(90deg,#a9884a,#f6dfa6,#a9884a);z-index:4;transform-origin:bottom}
+.ink{width:100%;font:44px 'Great Vibes',cursive;fill:var(--red);fill-opacity:0;stroke:var(--red);stroke-width:.7;stroke-dasharray:600;stroke-dashoffset:600}
+.c1,.c2{position:absolute;color:#b08d45;top:16px;left:18px;font-size:1.6rem}.c2{left:auto;right:18px}
+article{position:relative}
+nav button{display:flex;gap:4px;align-items:center}
