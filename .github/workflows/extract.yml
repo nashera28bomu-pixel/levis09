@@ -1,0 +1,35 @@
+name: Extract zip
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - smallie-at-19.zip
+      - .github/workflows/extract.yml
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Extract to repo root
+        run: |
+          if [ ! -f smallie-at-19.zip ]; then echo "No zip found"; exit 0; fi
+          unzip -q smallie-at-19.zip -d /tmp/out
+          cp -a /tmp/out/smallie-at-19/. .
+          rm smallie-at-19.zip
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Extract Smallie @ 19"
+          git push
+
+      - name: Test the build
+        run: |
+          if [ -f package.json ]; then npm install && npm run build; fi
