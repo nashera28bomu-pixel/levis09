@@ -1,33 +1,25 @@
-export default `To my Smallie, Levis ❤️
+export default `HAPPY BIRTHDAY, MY SPECIAL PERSON.
 
-HAPPY 19TH BIRTHDAY, SMALLIE!
+As the world welcomes another year, I get another beautiful reason to celebrate you.
 
-Today isn't just another birthday. It's a beautiful reminder of how far you've come and an opportunity to celebrate the incredible person you are.
+Kirote, I hope you understand just how special you are. Today is about celebrating your life, your beautiful existence, your dreams and everything that makes you the person you are.
 
-I honestly don't think I say this enough, but thank you.
+I want you to know that your presence means something. The little moments, the conversations, the laughter and even the ordinary days become memories worth keeping.
 
-Thank you for standing by me, for your constant support, for being my advisor, and for always finding a way to tolerate my excesses. 😂❤️ Thank you for listening, offering guidance, correcting me when necessary and being someone I can count on.
+As you step into this new year of your life, my prayer is that God walks ahead of you, guides your steps and fills your days with His goodness.
 
-I may not always express it, but I genuinely appreciate every little thing you've done. Your presence, advice and support have meant more than words can properly explain.
+May He grant you the desires of your heart, bless the work of your hands, give you wisdom in every decision and surround you with people and opportunities that bring out the best in you.
 
-And of course, I cannot forget my favourite title for you: MY LAWYER! ⚖️😂
+May your dreams find their way into reality. May you never lose your smile, your strength or the beautiful light that makes you uniquely you.
 
-You're already standing in law, and I have officially decided that I have lifetime access to legal counsel. No objections accepted! 😂
+And as we welcome another chapter of RUMION, I hope we continue creating memories, learning, growing and appreciating the little things that make our story meaningful.
 
-But on a serious note, Smallie, as you step into your 19th year, my prayer is that God goes before you in everything you do.
+I don't know everything the future holds, but I hope it brings us countless beautiful moments worth remembering.
 
-May He grant you the desires of your heart, open doors that no one can shut, give you wisdom beyond your years, strengthen you through every challenge and guide every step you take.
+Happy birthday, Kirote.
 
-May His grace always surround you, His favour speak for you, and His protection never depart from you.
+May this year be gentle with your heart, generous with its blessings and beautiful beyond your expectations.
 
-May this new chapter bring beautiful opportunities, genuine happiness, meaningful achievements and countless reasons to smile.
+Here's to you, to new beginnings, to beautiful memories and to everything still waiting ahead.
 
-Never doubt how valuable you are or how much your presence means to the people around you.
-
-Thank you for being you. Thank you for being my advisor. Thank you for putting up with me. And above everything, thank you for being Smallie.
-
-Here's to 19 years of life and an even more beautiful journey ahead.
-
-Happy birthday once again, Levis!
-
-With genuine appreciation and lots of love,`;
+With love,`;

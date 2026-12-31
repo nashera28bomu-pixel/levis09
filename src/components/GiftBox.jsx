@@ -16,6 +16,6 @@ export default function GiftBox({ onDone }) {
   }
   return <section className="on" ref={root}>
     <p>A little gift, with a lot of appreciation.</p>
-    <div className="gift"><div className="env"><span className="seal">S</span></div><div className="box" /><div className="ribbon" /><div className="lid" /><div className="bow" /></div>
+    <div className="gift"><div className="env"><span className="seal">♥</span></div><div className="box" /><div className="ribbon" /><div className="lid" /><div className="bow" /></div>
     <button disabled={busy} onClick={open}>UNWRAP YOUR GIFT</button></section>
 }

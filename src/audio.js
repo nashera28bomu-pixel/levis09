@@ -1,12 +1,13 @@
 // Optional files in public/audio: music.mp3, fireworks.mp3, gift.mp3, paper.mp3, typing.mp3
 // A missing file falls back to an original synthesised sound.
 const load = k => { try { return sessionStorage.getItem(k) !== 'off' } catch { return true } }
-export const prefs = { music: load('music'), effects: load('effects'), typing: load('typing') }
+export const prefs = { music: load('music'), effects: load('effects'), typing: load('typing'), vol: 1 }
+export function setVolume(v) { prefs.vol = v; if (track) track.volume = .45 * v }
 let ctx, timer, n = 0, track, bad = {}
 function tone(f, d, v, type = 'sine') {
   if (!ctx) return
   const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime
-  o.type = type; o.frequency.value = f; g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(.001, t + d)
+  o.type = type; o.frequency.value = f; g.gain.setValueAtTime(v * prefs.vol + .0001, t); g.gain.exponentialRampToValueAtTime(.001, t + d)
   o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + d)
 }
 const synth = { fireworks: [80, .5, .06, 'triangle'], gift: [660, 1.2, .08], paper: [330, .8, .06, 'triangle'], typing: [1400, .025, .012, 'square'] }
@@ -14,6 +15,7 @@ export function play(name) {
   if (!ctx || !prefs[name === 'typing' ? 'typing' : 'effects']) return
   if (bad[name]) return tone(...synth[name])
   const a = new Audio(`/audio/${name}.mp3`)
+  a.volume = prefs.vol
   a.onerror = () => { bad[name] = true; tone(...synth[name]) }
   a.play().catch(() => {})
 }

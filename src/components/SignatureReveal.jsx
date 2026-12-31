@@ -14,5 +14,5 @@ export default function SignatureReveal({ onDone }) {
   }, [])
   return <div ref={ref}><div id="line" />
     <svg className="ink" viewBox="0 0 320 64" aria-label="Smiley Cymor"><text x="4" y="46">Smiley Cymor ❤️</text></svg>
-    <p>Made with genuine appreciation. Just for you.</p></div>
+    <p>RUMION — A little story, still being written.</p></div>
 }

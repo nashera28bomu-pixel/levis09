@@ -19,7 +19,7 @@ export default function FireworksEngine({ scene }) {
     return () => { cancelAnimationFrame(id); removeEventListener('resize', size) }
   }, [])
   useEffect(() => {
-    const count = { INTRO: 7, GRAND_FINALE: 18 }[scene] || 0, mob = innerWidth < 700
+    const count = { INTRO: 7, CAKE: 8, GRAND_FINALE: 18 }[scene] || 0, mob = innerWidth < 700
     const timers = Array.from({ length: count }, (_, i) => setTimeout(() => {
       const col = ['#e7c98a', '#e0324f', '#fff4dc', '#ff9b45'][i % 4], bx = innerWidth * (.1 + Math.random() * .8), by = innerHeight * (.08 + Math.random() * .4)
       for (let k = 0; k < (mob ? 45 : 90); k++) { const a = Math.random() * 6.283, s = Math.random() * 3.5 + .5; P.current.push({ x: bx, y: by, u: Math.cos(a) * s, v: Math.sin(a) * s, l: 1, c: col }) }
